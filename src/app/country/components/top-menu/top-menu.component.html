@@ -1,0 +1,50 @@
+<nav class="p-4 w-full">
+  <div class="navbar bg-neutral text-neutral-content rounded-xl shadow-lg">
+    <div class="navbar-start">
+      <a class="btn btn-ghost text-xl" routerLink="/pages/home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 48 48">
+          <path fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="M24 4C13.507 4 5 12.507 5 23c0 10.51 14.86 21.666 18.675 22.753a.997.997 0 0 0 .65 0C28.14 44.666 43 33.51 43 23c0-10.493-8.507-19-19-19Zm0 13a6 6 0 1 0 0 12a6 6 0 0 0 0-12Z"/>
+        </svg>
+        Paises App
+      </a>
+    </div>
+
+    <div class="navbar-center hidden lg:flex">
+      <div class="flex gap-2">
+        <a class="btn btn-sm" routerLink="by-capital" routerLinkActive="btn-primary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 48 48">
+            <path fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" d="M20.5 10.537C20.5 6.514 22.833 4.503 24 4c1.167.503 3.5 2.514 3.5 6.537v7.543L43 31v4l-16-8v9l5 8l-8-3l-8 3l5-8v-9L5 35v-4l15.5-12.92z"/>
+          </svg>
+          Por capital
+        </a>
+        <a class="btn btn-sm" routerLink="by-country" routerLinkActive="btn-primary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 48 48">
+            <defs><mask id="ipSMapDraw1"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><path fill="#fff" stroke="#fff" d="M17 12L4 6v30l13 6l14-6l13 6V12L31 6z"/><path stroke="#000" d="M31 6v30M17 12v30"/><path stroke="#fff" d="m10.5 9l6.5 3l14-6l6.5 3m-27 30l6.5 3l14-6l6.5 3"/></g></mask></defs>
+            <path fill="currentColor" d="M0 0h48v48H0z" mask="url(#ipSMapDraw1)"/>
+          </svg>
+          Por pais
+        </a>
+        <a class="btn btn-sm" routerLink="by-region" routerLinkActive="btn-primary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 48 48">
+            <defs><mask id="ipSMapDistance1"><g fill="none" stroke-linejoin="round" stroke-width="4"><path fill="#fff" stroke="#fff" d="M39.3 6H8.7A2.7 2.7 0 0 0 6 8.7v30.6A2.7 2.7 0 0 0 8.7 42h30.6a2.7 2.7 0 0 0 2.7-2.7V8.7A2.7 2.7 0 0 0 39.3 6Z"/><path stroke="#000" stroke-linecap="round" d="m36 27l-7 3m-8 3l-7 3"/><path fill="#000" stroke="#000" d="M16 29q3-4.343 3-6a3 3 0 1 0-6 0q0 1.657 3 6Zm16-7q3-4.343 3-6a3 3 0 1 0-6 0q0 1.657 3 6Z"/></g></mask></defs>
+            <path fill="currentColor" d="M0 0h48v48H0z" mask="url(#ipSMapDistance1)"/>
+          </svg>
+          Por region
+        </a>
+      </div>
+    </div>
+
+    <div class="navbar-end lg:hidden">
+      <div class="dropdown dropdown-end">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /></svg>
+        </div>
+        <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow">
+          <li><a routerLink="by-capital" routerLinkActive="active" class="btn btn-ghost w-full">Por capital</a></li>
+          <li><a routerLink="by-country" routerLinkActive="active" class="btn btn-ghost w-full">Por pais</a></li>
+          <li><a routerLink="by-region" routerLinkActive="active" class="btn btn-ghost w-full">Por region</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>

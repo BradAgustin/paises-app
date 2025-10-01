@@ -1,0 +1,8 @@
+<country-search-input placeholder="Buscar por capital" (searchValue)="onSearch($event)" />
+
+<country-list
+  [countries]="countries()"
+  [errorMessage]="isError()"
+  [isEmpty]="countries().length === 0"
+  [isLoading]="isLoading()"
+/>
